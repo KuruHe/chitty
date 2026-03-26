@@ -1,0 +1,60 @@
+{
+  "name": "chitty",
+  "version": "0.1.0",
+  "description": "AI-powered screenshot assistant built with Electron",
+  "main": "src/main/index.js",
+  "author": "KuruHe",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "check": "node scripts/check.js",
+    "build": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.kuruhe.chitty",
+    "productName": "Chitty",
+    "files": [
+      "src/**/*",
+      "scripts/check.js",
+      "package.json",
+      "README.md",
+      ".env.example"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        "dmg",
+        "zip"
+      ]
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "zip"
+      ]
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Utility"
+    }
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "jimp": "^1.6.0",
+    "openai": "^4.104.0",
+    "screenshot-desktop": "^1.15.1",
+    "tesseract.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "electron": "^37.2.0",
+    "electron-builder": "^26.0.12"
+  }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chitty</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="titlebar">
+        <div>
+          <p class="eyebrow">AI Screenshot Assistant</p>
+          <h1>Chitty</h1>
+        </div>
+        <button id="captureButton" class="primary">New Capture</button>
+      </header>
+
+      <section class="status-card">
+        <div class="status-row">
+          <span class="shortcut-pill" id="shortcutLabel">Ctrl/Cmd + Shift + A</span>
+          <span class="status-dot" id="statusDot"></span>
+        </div>
+        <p id="statusText">Ready for your next screenshot.</p>
+      </section>
+
+      <section class="response-card">
+        <div class="response-header">
+          <div>
+            <p class="eyebrow">Latest Response</p>
+            <h2 id="responseType">No capture yet</h2>
+          </div>
+          <div class="actions">
+            <button id="copyButton" class="secondary" disabled>Copy</button>
+            <button id="reaskButton" class="secondary" disabled>Re-ask</button>
+          </div>
+        </div>
+        <div class="response-body markdown-body" id="responseBody">
+          Press the shortcut or click <strong>New Capture</strong> to analyze text from a screenshot.
+        </div>
+      </section>
+
+      <section class="history-card">
+        <div class="response-header">
+          <div>
+            <p class="eyebrow">Recent History</p>
+            <h2>Previous Queries</h2>
+          </div>
+        </div>
+        <div class="history-list" id="historyList"></div>
+      </section>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
