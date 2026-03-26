@@ -2,9 +2,27 @@
   "name": "chitty",
   "version": "0.1.0",
   "description": "AI-powered screenshot assistant built with Electron",
+  "homepage": "https://github.com/KuruHe/chitty",
   "main": "src/main/index.js",
   "author": "KuruHe",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KuruHe/chitty.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KuruHe/chitty/issues"
+  },
+  "keywords": [
+    "electron",
+    "desktop",
+    "ocr",
+    "openai",
+    "screenshot",
+    "assistant",
+    "cross-platform",
+    "productivity"
+  ],
   "scripts": {
     "start": "electron .",
     "dev": "electron .",
